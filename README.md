@@ -36,13 +36,13 @@
 （约 16:00 CET/CEST），全年都覆盖。GitHub Actions 的 cron 可能延迟几分钟到几十分钟，
 属于正常情况。
 
-## 上线还缺的两步
+## 当前上线状态
 
-1. **建 GitHub 仓库**：新建一个仓库（例如 `fx-lithium`），把本文件夹全部文件推上去。
-2. **Netlify 改成 Git 自动部署**：在 Netlify 里新建站点并选择从 Git 导入该仓库
-   （Build command 留空，Publish directory 留根目录），或把现有 `fx-lithium` 站点改成
-   连接该仓库；站点名保持 `fx-lithium`，地址仍为 `https://fx-lithium.netlify.app/`。
-   此后每天任务一提交，Netlify 自动重新发布，无需手动上传。
+仓库与站点均已上线：
+
+- GitHub 仓库：`wangsirokok-beep/fx-lithium`（本仓库）
+- 发布站点：<https://fx-lithium.netlify.app/>
+- 更新方式：GitHub Actions 每天定时生成 `index.html` 并提交回仓库，Netlify 自动发布
 
 ## 本地测试（不联网）
 
